@@ -1,0 +1,2348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Title</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+
+      img,
+      table {
+        max-width: 100%;
+      }
+
+      .style-01 {
+        box-sizing: content-box;
+        padding-left: 15px;
+        padding-right: 16px;
+        padding-bottom: 7px;
+        background-color: rgb(241, 241, 241);
+        position: relative;
+        font-style: italic;
+        font-weight: bold;
+        text-align: center;
+        color: rgb(51, 51, 51);
+        font-family:
+          "Proxima Nova",
+          ProximaNova-Regular,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Oxygen-Sans,
+          Ubuntu,
+          Cantarell,
+          "Helvetica Neue",
+          sans-serif;
+        font-size: 13.65px;
+        font-variant-ligatures: normal;
+        font-variant-caps: normal;
+        letter-spacing: normal;
+        orphans: 2;
+        text-indent: 0px;
+        text-transform: none;
+        widows: 2;
+        word-spacing: 0px;
+        -webkit-text-stroke-width: 0px;
+        white-space: normal;
+        text-decoration-thickness: initial;
+        text-decoration-style: initial;
+        text-decoration-color: initial;
+      }
+
+      .style-02 {
+        box-sizing: content-box;
+        background-color: rgb(225, 225, 225);
+        height: 2px;
+        margin-bottom: 7px;
+        margin-left: -15px;
+        margin-right: -12px;
+      }
+
+      .style-03 {
+        box-sizing: content-box;
+        background-color: transparent;
+        color: rgb(255, 111, 125);
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .style-04 {
+        box-sizing: content-box;
+        background-color: transparent;
+        color: rgb(51, 51, 51);
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: normal;
+      }
+
+      .style-05 {
+        box-sizing: content-box;
+        background-color: rgb(238, 27, 96);
+        color: rgb(255, 212, 68);
+        text-decoration: none;
+        text-align: center;
+        display: block;
+        padding: 2px;
+        box-shadow: rgb(238, 27, 96) 0px 8px 0px 15px;
+        font-size: 12px;
+        font-style: normal;
+      }
+
+      .style-06 {
+        box-sizing: content-box;
+        background-color: rgb(238, 27, 96);
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        display: block;
+        padding: 2px;
+        box-shadow: rgb(238, 27, 96) 0px 8px 0px 15px;
+        font-style: normal;
+      }
+
+      .style-07 {
+        box-sizing: content-box;
+        padding-left: 45px;
+        padding-right: 16px;
+        padding-bottom: 7px;
+        background-color: rgb(241, 241, 241);
+        position: relative;
+        color: rgb(51, 51, 51);
+        font-family:
+          "Proxima Nova",
+          ProximaNova-Regular,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Oxygen-Sans,
+          Ubuntu,
+          Cantarell,
+          "Helvetica Neue",
+          sans-serif;
+        font-size: 13.65px;
+        font-style: normal;
+        font-variant-ligatures: normal;
+        font-variant-caps: normal;
+        font-weight: 400;
+        letter-spacing: normal;
+        orphans: 2;
+        text-align: start;
+        text-indent: 0px;
+        text-transform: none;
+        widows: 2;
+        word-spacing: 0px;
+        -webkit-text-stroke-width: 0px;
+        white-space: normal;
+        text-decoration-thickness: initial;
+        text-decoration-style: initial;
+        text-decoration-color: initial;
+      }
+
+      .style-08 {
+        box-sizing: content-box;
+        background-color: rgb(225, 225, 225);
+        height: 2px;
+        margin-bottom: 7px;
+        margin-left: -45px;
+        margin-right: -12px;
+      }
+
+      .style-09 {
+        box-sizing: content-box;
+        position: absolute;
+        top: 4px;
+        left: 5px;
+        width: 28px;
+      }
+
+      .style-10 {
+        box-sizing: content-box;
+        border: 0px;
+        vertical-align: middle;
+        max-width: 28px;
+        height: auto;
+        max-height: 28px;
+      }
+
+      .style-11 {
+        box-sizing: content-box;
+        font-weight: bold;
+        position: relative;
+        left: -5px;
+      }
+
+      .style-12 {
+        box-sizing: content-box;
+        padding-left: 45px;
+        padding-right: 16px;
+        padding-bottom: 7px;
+        background-color: rgb(211, 229, 245);
+        position: relative;
+        color: rgb(51, 51, 51);
+        font-family:
+          "Proxima Nova",
+          ProximaNova-Regular,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Oxygen-Sans,
+          Ubuntu,
+          Cantarell,
+          "Helvetica Neue",
+          sans-serif;
+        font-size: 13.65px;
+        font-style: normal;
+        font-variant-ligatures: normal;
+        font-variant-caps: normal;
+        font-weight: 400;
+        letter-spacing: normal;
+        orphans: 2;
+        text-align: start;
+        text-indent: 0px;
+        text-transform: none;
+        widows: 2;
+        word-spacing: 0px;
+        -webkit-text-stroke-width: 0px;
+        white-space: normal;
+        text-decoration-thickness: initial;
+        text-decoration-style: initial;
+        text-decoration-color: initial;
+      }
+
+      .style-13 {
+        box-sizing: content-box;
+        background-color: rgb(177, 217, 250);
+        height: 2px;
+        margin-bottom: 7px;
+        margin-left: -45px;
+        margin-right: -12px;
+      }
+
+      .style-14 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: white;
+        text-decoration: none;
+        border-left: 10px solid rgb(254, 199, 1);
+        font-size: 13px;
+        padding: 3px 5px;
+      }
+
+      .style-15 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(119, 226, 245);
+        text-decoration: none;
+        border-left: 10px solid rgb(254, 199, 1);
+        font-size: 13px;
+        padding: 3px 5px;
+      }
+
+      .style-16 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(119, 226, 245);
+        text-decoration: none;
+        font-size: 13px;
+        border-left: 10px solid rgb(254, 199, 1);
+        padding: 3px 0px 3px 5px;
+      }
+
+      .style-17 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(211, 157, 0);
+        text-decoration: none;
+        font-size: 13px;
+        text-shadow:
+          rgb(244, 204, 46) 0.5px 0px 0px,
+          rgb(244, 204, 46) -0.5px 0px 0px,
+          rgb(244, 204, 46) 0px 0.5px 0px,
+          rgb(244, 204, 46) 0px -0.5px 0px;
+        font-weight: bold;
+        padding: 3px 0px;
+      }
+
+      .style-18 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(119, 226, 245);
+        text-decoration: none;
+        font-size: 13px;
+        padding: 3px 5px 3px 0px;
+      }
+
+      .style-19 {
+        box-sizing: content-box;
+        background-color: transparent;
+        color: rgb(145, 4, 0);
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .style-20 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(211, 157, 0);
+        text-decoration: none;
+        border-left: 10px solid rgb(254, 199, 1);
+        font-size: 13px;
+        text-shadow:
+          rgb(244, 204, 46) 0.5px 0px 0px,
+          rgb(244, 204, 46) -0.5px 0px 0px,
+          rgb(244, 204, 46) 0px 0.5px 0px,
+          rgb(244, 204, 46) 0px -0.5px 0px;
+        font-weight: bold;
+        padding: 3px 0px 3px 5px;
+      }
+
+      .style-21 {
+        box-sizing: content-box;
+        background: rgb(58, 56, 49);
+        color: rgb(119, 226, 245);
+        text-decoration: none;
+        font-size: 13px;
+        padding: 3px 0px;
+      }
+
+      .style-22 {
+        box-sizing: content-box;
+        background: black;
+        padding: 0.1563rem;
+      }
+
+      .style-23 {
+        box-sizing: content-box;
+        background-image:
+          url("https://imgsrv.roll20.net/?src=https%3A%2F%2Ffiles.d20.io%2Fimages%2F97938169%2F2H_jIrRYHQLhEIW3TlZYow%2Fmax.png%3F1574800581"),
+          url("https://imgsrv.roll20.net/?src=https%3A%2F%2Ffiles.d20.io%2Fimages%2F97938213%2FqxfGqZZDIGms6oySxMyPtA%2Fmax.png%3F1574800622"),
+          url("https://imgsrv.roll20.net/?src=https%3A%2F%2Ffiles.d20.io%2Fimages%2F97938159%2FDQvw7NbZMn_E52h6RW8DUA%2Fmax.png%3F1574800572"),
+          url("https://imgsrv.roll20.net/?src=https%3A%2F%2Ffiles.d20.io%2Fimages%2F97938152%2FiX1L3c8KUcynHfqZz1Qwgw%2Fmax.png%3F1574800563");
+        background-position:
+          left top,
+          right top,
+          right bottom,
+          left bottom;
+        background-repeat: no-repeat;
+        background-size: auto;
+        border: 1px solid rgb(229, 210, 128);
+        color: rgb(255, 255, 255);
+        padding: 0.3125rem;
+        background-color: black;
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+      }
+
+      .style-24 {
+        box-sizing: content-box;
+        font-family: Nunito, sans-serif;
+        font-weight: bold;
+        line-height: 1;
+        color: rgb(204, 204, 204);
+        margin: 0.3125rem 0.3125rem 0.4688rem;
+        font-size: 0.625rem;
+        text-rendering: optimizelegibility;
+        display: block;
+        text-align: center;
+        text-transform: uppercase;
+        padding: 0px;
+        letter-spacing: 0.1563rem;
+      }
+
+      .style-25 {
+        box-sizing: content-box;
+        margin: 0.3125rem;
+        font-size: 1.0938rem;
+        font-family: Nunito, sans-serif;
+        font-weight: bold;
+        line-height: 1;
+        color: rgb(229, 210, 128);
+        text-rendering: optimizelegibility;
+        display: block;
+        text-align: center;
+        text-transform: capitalize;
+        padding: 0px;
+      }
+
+      .style-26 {
+        box-sizing: content-box;
+        padding: 0.3125rem;
+        font-family: Roboto, Helvetica, Verdana, sans;
+      }
+
+      .style-27 {
+        box-sizing: content-box;
+        padding: 0.3125rem;
+        margin-bottom: 0.3125rem;
+        color: rgb(255, 255, 255);
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+        font-size: 1.0938rem;
+        font-weight: bold;
+        letter-spacing: 0.1em;
+        text-align: center;
+        text-transform: uppercase;
+        background: rgb(122, 7, 7);
+      }
+
+      .style-28 {
+        box-sizing: content-box;
+      }
+
+      .style-29 {
+        box-sizing: content-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 1364.07px;
+        margin: 0.4688rem auto;
+        font-size: 1.25rem;
+      }
+
+      .style-30 {
+        box-sizing: content-box;
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+        padding: 0.3125rem;
+        font-size: 1.0938rem;
+        text-align: center;
+      }
+
+      .style-31 {
+        box-sizing: content-box;
+        background: unset;
+        border: unset;
+        padding: 0px;
+        font-weight: normal;
+        cursor: help;
+        font-size: 1.875rem;
+        font-family: inherit;
+        margin: auto;
+      }
+
+      .style-32 {
+        box-sizing: content-box;
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+        font-size: 0.9375rem;
+      }
+
+      .style-33 {
+        box-sizing: content-box;
+        margin: auto;
+      }
+
+      .style-34 {
+        box-sizing: content-box;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        padding: 0.4688rem 0px;
+        border-top: 1px solid rgb(229, 210, 128);
+        border-bottom: 1px solid rgb(229, 210, 128);
+      }
+
+      .style-35 {
+        box-sizing: content-box;
+        font-family: Roboto, Helvetica, Verdana, sans;
+        font-size: 0.625rem;
+        font-weight: bold;
+        text-align: center;
+        text-transform: uppercase;
+        color: rgba(229, 210, 128, 0.8);
+      }
+
+      .style-36 {
+        box-sizing: content-box;
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+        font-size: 1.0938rem;
+        font-weight: bold;
+        text-align: center;
+        color: rgb(204, 204, 204);
+      }
+
+      .style-37 {
+        box-sizing: content-box;
+        background: unset;
+        border: unset;
+        padding: 0px;
+        font-weight: bold;
+        cursor: help;
+        font-size: 1.1em;
+        font-family: inherit;
+      }
+
+      .style-38 {
+        box-sizing: content-box;
+        background: black;
+        color: rgb(229, 210, 128);
+        text-decoration: underline;
+        padding: 0.1563rem;
+        display: block;
+        border: 1px solid rgb(229, 210, 128);
+        margin: 0.7031rem 0px 0px;
+        font-family: Roboto, Helvetica, Verdana, sans;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      .style-39 {
+        box-sizing: content-box;
+        padding: 0.3125rem;
+        margin-bottom: 0.3125rem;
+        color: rgb(255, 255, 255);
+        font-family: "Droid Serif", "Lucida Bright", Cambria, serif;
+        font-size: 1.0938rem;
+        font-weight: bold;
+        letter-spacing: 0.1em;
+        text-align: center;
+        text-transform: uppercase;
+        background: rgb(7, 109, 9);
+      }
+
+      .style-40 {
+        box-sizing: content-box;
+        margin-right: 0.2188rem;
+      }
+
+      .style-41 {
+        box-sizing: content-box;
+        font-family: Nunito, sans-serif;
+        font-weight: bold;
+        line-height: 1;
+        color: rgb(255, 255, 255);
+        margin: 0.3125rem;
+        font-size: 0.9375rem;
+        text-rendering: optimizelegibility;
+        display: block;
+        text-align: center;
+        text-transform: capitalize;
+        padding: 0px;
+      }
+
+      .style-42 {
+        box-sizing: content-box;
+        background-color: transparent;
+        color: rgb(238, 27, 96);
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .style-content {
+        max-width: 800px;
+        width: 100%;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content style-content">
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-03">섹스하고 싶어!</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-04">coc 7th FanMade Scenario</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-04">Written by. 9999</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-05">─────── CHAPTER 0 ───────</a
+        ><a class="style-06">러브러브♥드링크</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        오늘은 날씨가 좋네요.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 기세를 타서 쟈바워크 공원까지 데이트를 하러 나왔습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        오늘따라 바람도 살살 부는 것이 기분이 좋습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        아무래도 오늘은 좋은 일만 생길 것 같아요!
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>아핫, 나 따위와 시간을
+        내주다니... 고마워?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">'나 따위'같은 말은 그만 두라니까···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">나야말로, 외출 티켓 받아줘서 고마워.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        그 때, 옆에서 누군가가 말을 걸어옵니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        아하... 분탕을 치러 나온 모노쿠마 같습니다. [러브러브♥드링크] 라는
+        문구가 쓰여진 이상한 어깨띠를 차고 있습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        모노쿠마는 당신들에게 음료를 시음해 볼 것을 강력하게 권유합니다.
+        커플들의 사이를 좋게 만들어주는 음료라고 하네요!
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        음료에서는 굉장히 맛있어 보이는 향이 납니다! 당장 마셔보고 싶어질
+        정도로요!
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>자... 히나타군 어떻게 할까?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span><a class="style-15">···</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">대놓고 수상쩍은데···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-16">하지만<span>&nbsp;</span></a
+        ><a class="style-17">커플</a
+        ><a class="style-18">이라는 문구에 눈이 가는걸···</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">어이, 모노쿠마.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14"
+          >사이를 좋게 만들어 준다는 게 구체적으로 무슨 말이야···?</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-19"
+          >우뿌뿌.. 그건 마셔봐야 알지 않을까? 히나타군이라면 충분히 알 수
+          있을거야!</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        ...라며 두 손으로 입을 가리고 웃습니다.
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-15">역시나 알려주지 않는건가···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >이런 수상쩍은 음료, 평소라면 절대 마시지 않겠지만···</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-20">러브러브</a
+        ><a class="style-21">나<span>&nbsp;</span></a
+        ><a class="style-17">커플</a
+        ><a class="style-18">같은 문구 때문에 신경쓰인단 말이지.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">코마에다, 넌 어떻게 생각해?</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>뭐 내 행운이 있으니까 괜찮다고
+        생각하는데...
+      </div>
+      <div class="message general style-07">
+        아니, 히나타군이랑 데이트를 하러 나왔으니까 그 다음은 불행인 걸까?
+      </div>
+      <div class="message general style-07">
+        한번 그 다음에 올 절망을 위해서 즐겨보는 것도 재밌을거야!
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14"
+          >여, 연인과 데이트하는 건 행운 같은 게 아니라 평범한 거라고!</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">그러니까 불행 같은 건 안 와!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">젠장, 모노쿠마! 음료 줘!</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        음료를 마시고 났더니 모노쿠마는 "우뿌뿌"하며 불길한 웃음소리를 내고
+        사라졌습니다.
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>히나타군 마신거구나! 후후..
+        지금 상태가 어때?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">마시기 전과 다르지 않은 것 같은데..</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >냉정하게 생각해보면 애초에 음료 정도로 상태가 달라질 리 없나.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >러브러브니 뭐니 하는 문구에 현혹된 내가 바보같다···.</a
+        >
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>그럼 이제 슬슬 이동할까? 혹시
+        어떤 일이 생길지도 모르잖아?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">아아, 그러자.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">딱히 뭔갈 기대하는 건 아니라고.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        그냥 별일이다하고 넘기려 한 순간.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        약의 효과가 나타납니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-03"
+          >오늘따라 코마에다가 한층 색스럽게 보입니다. 눈에 뭐라도 씌인
+          걸까요?</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-03"
+          >지금 당장이라도 그와 섹스하고 싶다는 생각이 머릿속에 가득
+          차오릅니다.</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-03"
+          >코마에다도 싫은 기색이 아닙니다. 하지만 이곳에서는 무리가 있겠지요.
+          오늘은 채집을 쉬는 날이고, 아닌 척하면서도 우리를 쳐다보고
+          있으니까요.</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-03">어쩌지? 우린 어디에 가서 섹스를 해야 할까요?</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-05">─────── CHAPTER ? ───────</a
+        ><a class="style-06">섹스하고 싶어!</a>
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">그럼 여기로 가 보자.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">사람이 없을 것 같은 도서관으로 향했다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 도서관으로 향했습니다. 퀴퀴한 책의 향기, 조용한 실내...
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        이런 곳에서 숨소리를 참아가며 하는 것도 즐겁지 않을까요?
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        안에는 사람이 없는 편이지만, 마땅한 장소가 있을까요....
+      </div>
+      <div class="message general you style-12">
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right fullcrit style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll critsuccess "&gt;10&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;6&lt;/span&gt;)'
+                    >96</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        어느 곳이든 책이 꽉꽉 차 있는 것 같습니다. 왜 이런 곳은 안 치우는
+        걸까요...
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">젠장, 그럼 여기는···?</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">여기야말로 아무도 없겠다 싶은 영화관으로 향했다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        어차피 지금은 영화를 상영하지 않습니다. 어쩌면 들키지 않고 즐길 수
+        있을지도 모르겠어요...?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right fullcrit style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll critsuccess "&gt;10&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;9&lt;/span&gt;)'
+                    >99</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        이럴수가, 지도교사 우사미가 나타나 문을 열어줄 수 없다고 합니다. 어쩔 수
+        없는 거겠죠...
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">아니, 애초에 여기부터 가봐야 했어!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">코마에다의 코티지로 향했다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        역시 섹스의 정석은 이런 곳이 아닐까요? 꽤나 깔끔하고 고급스러운
+        코티지입니다.
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;8&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;7&lt;/span&gt;)'
+                    >77</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        안에 들어가자마자 그의 체향이 풍겨옵니다. 코마에다도 싫어하는 분위기가
+        아닙니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        당신과 코마에다가 침대에 앉자마자, 털썩! 하고 침대가 망가집니다. 우리는
+        왜이렇게 운이 없는걸까요?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">다음은 여기다!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">공중 화장실로 향한다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 공원 내부의 공중 화장실로 들어왔습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        퀴퀴한 냄새가 나긴 하지만, 이곳에서 스릴 있게 섹스하는 것도 좋지 않을까?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right fullfail style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;7&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll critfail "&gt;10&lt;/span&gt;)'
+                    >70</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        이럴수가... 모든 칸이 고장인 모양입니다. 게다가 전부 길어질 것 같군요.
+        정말 운이 없네요...
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">젠장, 그렇다면 여긴....!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">군사시설의 트럭으로 향한다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 군사시설에 있던 트럭을 기억해 냈습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        그 안에서라면 다른 사람의 눈을 피해 아찔한 섹스를 즐길 수 있지
+        않을까....?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__success style-39">
+                <span class="style-28" data-i18n="success">성공</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;4&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;8&lt;/span&gt;)'
+                    >38</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        트럭의 문이 부드럽게 열립니다. 트럭의 주변에는 사람도 없군요....
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14"
+          >코, 코마에다. 여기라면 괜찮을 것 같은데 어때···?</a
+        >
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>응, 히나타군... 나도
+        괜찮으니까...
+      </div>
+      <div class="message general style-07">마음대로 해줘?</div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span><a class="style-14">하···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >코마에다를 먼저 태운 뒤, 서둘러 트럭에 올라타 문을 닫았다.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >거칠게 닫느라 쾅 소리가 났지만 군사시설엔 아무도 없을테고···.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">그대로 코마에다에게 다급하게 입을 맞췄다.</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>으응...(히나타군 오늘따라
+        급한가보네... 아까 그 약 떄문인가...? 평소와는 다른 거친 입맞춤에 기분이
+        좋아서 그를 따라 혀를 거칠게 엮었다. 계속, 계속 입술을 맞대고 있었다.)
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">음, 후···</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">키스하는 것 만으로 머리가 이상해질 것 같다.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >코마에다의 티셔츠 속으로 손을 넣어 가슴을 그러쥐다,</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">유두를 집어 손가락 안에서 짓이겼다.</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>읏,하윽..!
+        히나타군,잠깐(예민한 부분... 한번 알게 된 뒤로 계속 건드린다. 기분
+        좋아...)
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        누군가가 지나간다면 유리창 너머로 그 누군가에게 보여질 지 모른다는
+        생각이 들었지만, 그 또한 흥분이 되어 찾아옵니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        좁은 좌석 위에 몸을 포개 겹치고, 서로에 대한 열망을 눈빛에 담아
+        교환하며....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        .....상대의 옷 속에 손을 집어넣던 그 때......
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;5&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;5&lt;/span&gt;)'
+                    >45</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        그 때, 누군가가 창문을 똑 똑 두드립니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        "히나타씨! 잠시 트럭에서 볼 일이 있는데 실례해도 괜찮으시겠습니까?"
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        밖에는 소니아가 창문 안쪽을 볼락말락 쳐다보며 문을 두드리고 있습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        옆에는 소니아와 약속이 있는 것처럼 보이는 다나카가 이쪽을 노려보고
+        있네요....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        어서 나와서 다른 곳을 찾아보는 것이 좋겠습니다.
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-15">어기적거리며 나온 나는,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >등을 구부린 채 코마에다의 손을 붙잡고 빠르게 라이브하우스로
+          향했다···.</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 라이브 하우스에 왔습니다. 어두운 조명, 푹신한 소파.....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        즐기러 오는 애들에게는 미안하지만, 섹스를 즐기기에 꽤나 안성맞춤인
+        곳일지도....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        하지만 오늘은 애들도 시간이 많습니다. 과연 비어 있을까요?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__failure style-27">
+                <span class="style-28" data-i18n="failure">실패</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;8&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;4&lt;/span&gt;)'
+                    >74</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        이럴수가... 사이온지와 코이즈미가 안에서 대화하는 소리가 들립니다.
+        다음에 다시 옵시다....
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">크윽, 이렇게 된 이상···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">전자상가의 골목으로 향한다.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 전자상가에 있는 골목으로 들어가려 합니다....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        이런 곳에서 하는 섹스도 짜릿하지 않을까요?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__success style-39">
+                <span class="style-40" data-i18n="extreme">극단적</span
+                ><span class="style-28" data-i18n="success">성공</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right fullfail style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll critfail "&gt;1&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;7&lt;/span&gt;)'
+                    >7</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/1) = floor(50/1)"
+                    >50</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__verbose style-34">
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="regular"
+                  >
+                    보통
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/1) = floor(50/1)"
+                      >50</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="hard"
+                  >
+                    어려움
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/2) = floor(50/2)"
+                      >25</span
+                    >
+                  </div>
+                </div>
+                <div class="sheet-coc-roll__verboseitem style-28">
+                  <div
+                    class="sheet-coc-roll__verbosetitle style-35"
+                    data-i18n="extreme"
+                  >
+                    극단적
+                  </div>
+                  <div class="sheet-coc-roll__verbosetarget style-36">
+                    <span
+                      class="inlinerollresult showtip tipsy-n-right style-37"
+                      title="Rolling floor(50/5) = floor(50/5)"
+                      >10</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        다행히 그다지 더럽지는 않습니다. 이정도면 괜찮겠어요!
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">코마에다, 이런 곳이라도 괜찮을까?</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">미안하지만 더 이상은 참기가 힘들어···!</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>(히나타군 많이 급해보이네...
+        짐승같아) 응...괜찮으니까, 잘 부탁해?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">으, 코마에다···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">코마에다를 벽에 밀어붙여 다시금 입을 맞췄다.</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>아,으으응...흣,아....(작게
+        앓는 신음을 내뱉었다. 히나타군의 혀... 너무 뜨거워.... 꾹 세워서
+        짓이기듯이 혀를 누른다. 점점 입가에 타액이 번진다.)
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">후, 윽···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >키스를 이어가며 코마에다의 뒤로 손을 뻗어 엉덩이를 세게 쥐었다.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >파득 튀는 코마에다의 반응에 침을 꿀꺽 삼키고 입구에 손가락을 하나
+          밀어넣었다.</a
+        >
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>아,윽....하아...아..!(좁은
+        입구에 두꺼운 손가락이 하나 들어오자 안을 꼭 조여왔다. 오랜만에 해서
+        그런지 의도치 않았음에도 자꾸 힘이 들어가고 만다. 아직은 이물감만
+        느껴지는데도 다음에 올 자극에 머리까지 자극이 오는 기분이다.)
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">코마에다, 힘 빼줘···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">손가락 하나 정도인데 이렇게 조여서야,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">내 것이 들어갈 턱이 없다.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">그것과 별개로,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">시각적으로도 촉각적으로도 청각적으로도</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >자극이 너무 심해서 내 물건은 이미 터지기 일보직전이지만.</a
+        >
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        적당히 어두운 그림자, 울리는 숨소리....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        아무도 우리가 이런 곳에서 짜릿한 일을 할 것이라는 건 모를 것입니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        .......적당히 시작되려 할 때쯤........
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span>
+        <div class="sheet-rolltemplate-callofcthulhu style-22">
+          <div class="sheet-coc-roll__container style-23">
+            <h2 class="style-24">히나타</h2>
+            <h1 class="style-25">luck</h1>
+            <h3 class="style-41">
+              <span class="style-28" data-i18n="hard">어려움</span>
+            </h3>
+            <div class="sheet-coc-roll__wrapper style-26">
+              <div class="sheet-coc-roll__success style-39">
+                <span class="style-40" data-i18n="hard">어려움</span
+                ><span class="style-28" data-i18n="success">성공</span>
+              </div>
+              <div class="sheet-coc-roll__result style-29">
+                <span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title='Rolling ((1d10-1)*10)+1d10cs1cf10 = (((&lt;span class="basicdiceroll"&gt;3&lt;/span&gt;)-1)*10)+(&lt;span class="basicdiceroll"&gt;4&lt;/span&gt;)'
+                    >24</span
+                  ></span
+                ><span class="sheet-coc-roll__vs style-32"
+                  ><span class="style-33" data-i18n="vs.">vs.</span></span
+                ><span class="sheet-coc-roll__roll style-30"
+                  ><span
+                    class="inlinerollresult showtip tipsy-n-right style-31"
+                    title="Rolling floor(50/2) = floor(50/2)"
+                    >25</span
+                  ></span
+                >
+              </div>
+              <div class="sheet-coc-roll__attr-container style-28"></div>
+              <div class="sheet-coc-roll__buttons style-28">
+                <a
+                  class="style-38"
+                  href="https://app.roll20.net/campaigns/chatarchive/~-OsWu9OcoVUsNbkkgl1n%7Cbonus"
+                  >bonus / penalty</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        밖에서 누군가가 기웃대다가 다시 가 버립니다. 다행이네요, 아슬아슬했어요.
+        하지만 이런 스릴도 이런 장소에서 하는 섹스의 묘미 아닐까요?
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>흑,지금도 충분,히 빼고
+        있어어...! (내 마음대로 될 리가 없다는 걸 어렴풋이 알텐데...! 눈에는
+        생리적인 눈물이 고인다. 두꺼운 손가락이 안을 휘젓는 것이 느껴진다. 이런
+        곳에서 야한 짓을 하고 있다는 배덕감으로 왠지 모를 쾌락이 온다.)
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">큭, 젠장···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >손가락을 빼고, 코마에다를 뒤집어 벽을 보게 한 다음,</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >침을 뱉은 뒤 손가락을 세 개 꾸우욱 밀어넣기 시작했다.</a
+        >
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>아아윽,갑자기 그렇,게
+        들어오면..! (갑작스러운 손가락에 꽈아악 내벽을 좋았다. 아무리 급하다고
+        해도...!! 일주일만에 그런 자극은 익숙하지 않다고... 숨이 달뜨고 나도
+        모르게 혀를 빠딱빠닥 내민다.) 응,하.. 히윽! (갑자기 네가 한 지점을
+        찌르자 허리를 크게 흔들었다. 눈을 질끈 감는 채 앓는 소리를 낸다.)
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-15">윽, 방금이 전립선이었나···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >코마에다의 등에 찰싹 달라붙어 반대편 손으로는 유두를 짓뭉개며
+          오른손을 움직였다.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">방금 코마에다가 느꼈던 지점을 집요하게 건드린다.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">하아··· 이제, 넣을게. 더이상은 한계니까.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >그렇게 말하며, 내 물건을 꺼내 코마에다의 안에 박아넣었다.</a
+        >
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>윽, 아 잠시,마안..!! (또
+        여기야. 네 오른손이 건들 떄마다 찌릿찌릿한 쾌락이 올라와서 신음을 참을
+        수가 없다.) 아, 양쪽, 그, 만 (계속 제 자극점을 건들자 허리가 휘었다.
+        잠만, 갈 거 같아.... 곧바로 네 것이 제 안을 꽉 채우는 이 기분이 좋았다.
+        꾸물꾸물 점점 익숙해지며 내벽을 꽉 조였다,) 아, 아아...! 핫, 으, 나, 아,
+        갈, 것 으으응...♡
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">윽···! 코마에다, 코마에다아···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">넣는 것만으로도 너무 기분 좋았는데,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">움직일 때마다, 특히 다시 뺄 때마다</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15"
+          >놓치지 않겠다는 듯 달라붙어오는 내벽이 너무나 사랑스럽고,</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">또 기분이 좋아서 정신이 아득해질 것 같다···.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">웃, 나도, 쌀 것 같아···! 크윽,</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>(몸을 바들바들 떨면서 가버린
+        직후에도 계속 내 안으로 들어왔다 나갔다하며 극점을 찔렀다.) 히윽..! 읏,
+        자,잔뜨윽....내보내,도 좋으니,까아...♡ (네 것을 꽉 족이며 안에내달라고
+        매달렸다. 격하게 허리를 흔드는 움직임에 무릎이 쓸리는 느낌이 들었다.
+        기분 좋아.... 자극이 너무 강해서 제대로 된 말을 할 수가 없다, 이미 간
+        지는 오래라 끝에서 정액이 새어나오는 듯 줄줄 나오고 있었다.) 으응....
+        아, 채워, 채워 줘어.... 나를, 히나타군의 것으로.... 만들어 줘....♡
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">아아, 말하지 않아도, 잔뜩 채워 줄 테니까···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">으, 큭···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">격렬하게 움직이던 허리의 속도를 줄여,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">느긋하게 움직이며 코마에다의 안에 냈다.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">넣은 채인 그대로 코마에다를 뒤에서 끌어안았다.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">뺨에 닿는 코마에다의 등은,</a>
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-15"
+          >평소보다 따뜻했지만 내 체온에 비하면 시원해 기분 좋다.</a
+        >
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">···미안, 그러고 보니, 콘돔을 안 꼈네.</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>(네가 안에 사정하는 동시에
+        같이 내보냈다. 너의 것을 펴바르는 것처럼 한 방울도 놓치지 않겠다는 듯이
+        꽉 조인다. 힘이 빠지고 허벅지가 바들바들 떨렸다.) 하으으.... 잘
+        먹었습니다아...♡ (한번 했을 뿐인데 워낙 거칠게 해서인지 허리가 끊어질 것
+        같다. 그런 기분을 티 내지 않으며 녹은 눈으로 너를 바라봤다.) 히나타군,
+        기분 좋았어...?
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-14">···윽, 일부러 물어보는 거냐?</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-14">기분 좋았던 게 당연하잖아.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">이 자식, 눈빛이 너무 야하다고···!</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">이대로라면 또 서버리고 말겠어.</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">라고 생각하며 물건을 빼자,</a>
+      </div>
+      <div class="message general you style-12">
+        <a class="style-15">코마에다의 안에 냈던 정액의 일부가</a>
+      </div>
+      <div class="message general you style-12">
+        <div class="spacer style-13"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891646/1bIiazHgQ4R_KtucbVnycw/med.png?1778757023"
+          />
+        </div>
+        <span class="by style-11">히나타:</span
+        ><a class="style-15">그대로 녀석의 바지로 주루룩 흘러내렸다···.</a>
+      </div>
+      <div class="message general style-07">
+        <div class="spacer style-08"></div>
+        <div class="avatar style-09" aria-hidden="true">
+          <img
+            class="style-10"
+            src="https://files.d20.io/images/486891538/uvfKUfgwMJBwf-W9NiT9NQ/med.jpg?1778756861"
+          />
+        </div>
+        <span class="by style-11">코마에다:</span>어라... (답지 않게 눈이 크게
+        뜨였다. 코티지에 돌아가서 빨래라도 해야겠네... 라고 생각하며 일어난다.)
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        열중해서 한참 즐거운 시간을 보내고 나니, 슬슬 돌아갈 시간이 된 것
+        같습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        우리는 아까의 일을 기억한 채 서로 헤어져 돌아갑니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        운이 좋은지 아무 일도 있지 않았습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        바람이 시원하게 불어오지만 서로를 향한 색욕은 전혀 식고 있지 않습니다.
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        밤 시간 이후에 한번 더 할까요? 꼭 코티지가 아니어도 좋아요. 왜냐면.....
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-05">─────── ED. 1 ───────</a
+        ><a class="style-06">당신과 함께라면 어디든 좋아.</a>
+      </div>
+      <div class="message desc style-01">
+        <div class="spacer style-02"></div>
+        <a class="style-42">GOOD END. 당신과 함께라면 어디든 좋아.</a>
+      </div>
+    </div>
+  </body>
+</html>
